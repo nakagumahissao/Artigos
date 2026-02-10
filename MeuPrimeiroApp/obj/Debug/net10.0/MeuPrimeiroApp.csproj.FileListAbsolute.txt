@@ -1,0 +1,14 @@
+E:\CSharp\Artigos\MeuPrimeiroApp\bin\Debug\net10.0\MeuPrimeiroApp.exe
+E:\CSharp\Artigos\MeuPrimeiroApp\bin\Debug\net10.0\MeuPrimeiroApp.deps.json
+E:\CSharp\Artigos\MeuPrimeiroApp\bin\Debug\net10.0\MeuPrimeiroApp.runtimeconfig.json
+E:\CSharp\Artigos\MeuPrimeiroApp\bin\Debug\net10.0\MeuPrimeiroApp.dll
+E:\CSharp\Artigos\MeuPrimeiroApp\bin\Debug\net10.0\MeuPrimeiroApp.pdb
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\MeuPrimeiroApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\MeuPrimeiroApp.AssemblyInfoInputs.cache
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\MeuPrimeiroApp.AssemblyInfo.cs
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\MeuPrimeiroApp.csproj.CoreCompileInputs.cache
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\MeuPrimeiroApp.dll
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\refint\MeuPrimeiroApp.dll
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\MeuPrimeiroApp.pdb
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\MeuPrimeiroApp.genruntimeconfig.cache
+E:\CSharp\Artigos\MeuPrimeiroApp\obj\Debug\net10.0\ref\MeuPrimeiroApp.dll
